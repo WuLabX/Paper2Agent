@@ -223,3 +223,9 @@ Use Scanpy MCP to preprocess and cluster the single-cell dataset pbmc_all.h5ad.
 }
 ```
 
+
+## Antimicrobial peptide reproduction audit
+
+For AMP studies see the [five-dimensional evidence guide (中文)](skills/paper2agent/amp/knowledge.zh.md) and [audit instructions](skills/paper2agent/amp/PROMPT.md).
+Run `python3 skills/paper2agent/amp/audit.py skills/paper2agent/amp/example.json`.
+This synthetic example intentionally exits 1 for review (40/80 was reported as 40%).

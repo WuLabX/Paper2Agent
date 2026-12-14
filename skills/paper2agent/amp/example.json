@@ -1,0 +1,84 @@
+{
+  "metric": "示例表1 预测阳性率（虚构）",
+  "reference": 0.5,
+  "reference_source": "表1",
+  "reported": 0.4,
+  "reported_source": "summary:2",
+  "tolerance": 0.01,
+  "tolerance_source": "预注册示例 §1",
+  "counts": {
+    "positive": 40,
+    "total": 80,
+    "source": "counts.log:1"
+  },
+  "task": {
+    "paper": [
+      "预测阳性/有效肽数",
+      "附表 S1"
+    ],
+    "code": [
+      "预测阳性/有效肽数",
+      "config.json:1"
+    ],
+    "run": [
+      "预测阳性/有效肽数",
+      "run.log:1"
+    ]
+  },
+  "representation": {
+    "paper": [
+      "每条成熟肽一次",
+      "附表 S2"
+    ],
+    "code": [
+      "每条成熟肽一次",
+      "config.json:2"
+    ],
+    "run": [
+      "每条成熟肽一次",
+      "run.log:2"
+    ]
+  },
+  "mechanism": {
+    "paper": [
+      "独立分类器复评",
+      "附表 S3"
+    ],
+    "code": [
+      "独立分类器复评",
+      "config.json:3"
+    ],
+    "run": [
+      "独立分类器复评",
+      "run.log:3"
+    ]
+  },
+  "training": {
+    "paper": [
+      "仅推理，权重 A，测试集 B",
+      "附表 S4"
+    ],
+    "code": [
+      "仅推理，权重 A，测试集 B",
+      "config.json:4"
+    ],
+    "run": [
+      "仅推理，权重 A，测试集 B",
+      "run.log:4"
+    ]
+  },
+  "constraints": {
+    "paper": [
+      "评估器 C，规则 R，去重后统计",
+      "附表 S5"
+    ],
+    "code": [
+      "评估器 C，规则 R，去重后统计",
+      "config.json:5"
+    ],
+    "run": [
+      "评估器 C，规则 R，去重后统计",
+      "run.log:5"
+    ]
+  }
+}

@@ -5,6 +5,8 @@ description: Convert research papers and associated files, research code, or bot
 
 # Paper2Agent
 
+For antimicrobial peptide (AMP) papers or repositories, also follow the [AMP evidence audit](amp/PROMPT.md) before reporting reproduction results. Keep audit records in the work directory. Report missing inputs explicitly. This audit supplements all standard checks.
+
 Route by the supplied inputs and requested outcome:
 
 - For paper PDFs and associated files, follow [Paper2Skill](paper2skill/SKILL.md).
