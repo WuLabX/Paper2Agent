@@ -5,6 +5,8 @@ description: Convert research papers and associated files, research code, or bot
 
 # Paper2Agent
 
+For antimicrobial peptide (AMP) paper reproduction, evaluation discrepancies or historical comparisons, route to [Amp2Agent](../amp2agent/SKILL.md) first. If installed separately, locate the sibling `amp2agent` skill or use the repository copy. Its coordinator invokes the components below directly. Keep the paper claim comparison separate from wrapper agreement. Other research tasks retain the standard workflow.
+
 Route by the supplied inputs and requested outcome:
 
 - For paper PDFs and associated files, follow [Paper2Skill](paper2skill/SKILL.md).

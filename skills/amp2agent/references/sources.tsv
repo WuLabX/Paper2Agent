@@ -1,0 +1,39 @@
+url	title	source_checked	pmcid
+https://doi.org/10.1038/s42003-024-06911-1	PepNet: an interpretable neural network for anti-inflammatory and antimicrobial peptides prediction using a pre-trained protein language model.	PMC JATS (selected sections)	PMC11438969
+https://doi.org/10.1186/s12864-022-08310-4	AMPlify: attentive deep learning model for discovery of novel antimicrobial peptides effective against WHO priority pathogens.	PMC JATS (selected sections)	PMC8788131
+https://doi.org/10.1371/journal.pone.0118432	The precision-recall plot is more informative than the ROC plot when evaluating binary classifiers on imbalanced datasets.	Europe PMC abstract	PMC4349800
+https://doi.org/10.1093/bib/bbac343	Benchmarks in antimicrobial peptide prediction are biased due to the selection of negative data.	PMC JATS (selected sections)	PMC9487607
+https://doi.org/10.1038/s41467-023-36994-z	Discovering highly potent antimicrobial peptides with deep generative model HydrAMP.	PMC JATS (selected sections)	PMC10017685
+https://doi.org/10.3390/ijms25105506	De Novo Antimicrobial Peptide Design with Feedback Generative Adversarial Networks.	PMC JATS (selected sections)	PMC11122239
+https://doi.org/10.1021/acsinfecdis.1c00210	Antimicrobial Susceptibility Testing of Antimicrobial Peptides Requires New and Standardized Testing Structures.	PMC JATS (selected sections)	PMC8764967
+https://doi.org/10.1128/msystems.00299-21	AI4AMP: an Antimicrobial Peptide Predictor Using Physicochemical Property-Based Encoding Method and Deep Learning.	PMC JATS (selected sections)	PMC8594441
+https://doi.org/10.1073/pnas.2016239118	Biological structure and function emerge from scaling unsupervised learning to 250 million protein sequences.	Europe PMC abstract	PMC8053943
+https://doi.org/10.1016/0022-2836(82)90515-0	A simple method for displaying the hydropathic character of a protein.	Europe PMC metadata	-
+https://doi.org/10.1038/299371a0	The helical hydrophobic moment: a measure of the amphiphilicity of a helix.	Europe PMC abstract	-
+https://doi.org/10.1093/nar/gkae1019	dbAMP 3.0: updated resource of antimicrobial activity and structural annotation of peptides in the post-pandemic era.	PMC JATS (selected sections)	PMC11701527
+https://doi.org/10.1093/bib/bbae215	HighFold: accurately predicting structures of cyclic peptides and complexes with head-to-tail and disulfide bridge constraints.	PMC JATS (selected sections)	PMC11070728
+https://doi.org/10.1093/bioinformatics/bty179	Deep learning improves antimicrobial peptide recognition.	PMC JATS (selected sections)	PMC6084614
+https://doi.org/10.1093/bib/bbae308	TP-LMMSG: a peptide prediction graph neural network incorporating flexible amino acid property representation.	Europe PMC abstract	PMC11200197
+https://proceedings.mlr.press/v70/sundararajan17a.html	Axiomatic Attribution for Deep Networks	proceedings / arXiv metadata	-
+https://doi.org/10.1145/2939672.2939778	"Why Should I Trust You?": Explaining the Predictions of Any Classifier	Crossref metadata	-
+https://arxiv.org/abs/1705.07874	A Unified Approach to Interpreting Model Predictions	proceedings / arXiv metadata	-
+https://doi.org/10.1038/s41467-025-64378-y	DLFea4AMPGen de novo design of antimicrobial peptides by integrating features learned from deep learning models.	Europe PMC abstract	PMC12528727
+https://doi.org/10.18653/v1/N19-1357	Attention is not Explanation	Crossref metadata	-
+https://doi.org/10.1021/acs.jcim.3c01881	Multi-CGAN: Deep Generative Model-Based Multiproperty Antimicrobial Peptide Design.	Europe PMC abstract	-
+https://doi.org/10.1126/sciadv.adp7171	Artificial intelligence using a latent diffusion model enables the generation of diverse and potent antimicrobial peptides.	PMC JATS (selected sections)	PMC11797553
+https://doi.org/10.1038/s42003-025-08282-7	AMPGen: an evolutionary information-reserved and diffusion-driven generative model for de novo design of antimicrobial peptides.	PMC JATS (selected sections)	PMC12125351
+https://arxiv.org/abs/2210.02747	Flow Matching for Generative Modeling	proceedings / arXiv metadata	-
+https://proceedings.mlr.press/v235/li24o.html	Full-Atom Peptide Design based on Multi-modal Flow Matching	proceedings / arXiv metadata	-
+https://doi.org/10.1002/advs.202406305	ProT-Diff: A Modularized and Efficient Strategy for De Novo Generation of Antimicrobial Peptide Sequences by Integrating Protein Language and Diffusion Models.	Europe PMC abstract	PMC11578372
+https://doi.org/10.1038/s41598-026-56004-8	QMAP: a benchmark for standardized evaluation of antimicrobial peptide MIC and hemolytic activity regression.	PMC JATS (selected sections)	PMC13473575
+https://doi.org/10.3389/fmicb.2022.971503	Identifying novel antimicrobial peptides from venom gland of spider Pardosa astrigera by deep multi-task learning.	PMC JATS (selected sections)	PMC9449525
+https://doi.org/10.1109/JBHI.2026.3710812	Multi-Property Optimization of Antimicrobial Peptides Using Reinforcement Learning and Conditional Independence Regularization.	Europe PMC abstract	-
+https://doi.org/10.1101/2025.04.29.641945	PepSeek: Universal Functional Peptide Discovery with Cooperation Between Specialized Deep Learning Models and Large Language Model	Europe PMC abstract	-
+https://doi.org/10.1371/journal.pcbi.1004961	Ten Simple Rules for Effective Statistical Practice.	Europe PMC metadata	PMC4900655
+https://doi.org/10.1093/bib/bbaf202	Predicting the structures of cyclic peptides containing unnatural amino acids by HighFold2.	Europe PMC abstract	PMC12066415
+https://doi.org/10.1186/s13321-025-01115-z	How to build machine learning models able to extrapolate from standard to modified peptides.	PMC JATS (selected sections)	PMC12751563
+https://doi.org/10.1038/s41598-020-73644-6	Machine learning-guided discovery and design of non-hemolytic peptides.	PMC JATS (selected sections)	PMC7538962
+https://doi.org/10.1093/nar/gkae1046	DRAMP 4.0: an open-access data repository dedicated to the clinical translation of antimicrobial peptides.	PMC JATS (selected sections)	PMC11701585
+https://doi.org/10.1093/bioinformatics/bts565	CD-HIT: accelerated for clustering the next-generation sequencing data.	Europe PMC abstract	PMC3516142
+https://doi.org/10.1016/j.jare.2025.04.046	AMPCliff: Quantitative definition and benchmarking of activity cliffs in antimicrobial peptides.	PMC JATS (selected sections)	PMC12869253
+https://doi.org/10.33011/livecoms.1.1.5067	Best Practices for Quantification of Uncertainty and Sampling Quality in Molecular Simulations [Article v1.0].	Europe PMC abstract	PMC6286151

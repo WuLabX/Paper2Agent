@@ -1,3 +1,55 @@
+# Amp2Agent · 抗菌肽论文复现审计
+
+本分支在 Paper2Agent 上增加 [`$amp2agent`](skills/amp2agent/SKILL.md)。它把论文阅读包、评估代码 MCP、独立外评 MCP 和逐轮对照表整理成单篇论文 Agent。它面向抗菌肽生成与分类论文的**评估复核**，不生成或优化肽序列。
+
+在合成示例里，原文报告 0.80，原生和 MCP 都得到 0.70。封装差为 0，二者与原文的差都为 −0.10。查明计算分子时漏算最后一组后，第二轮才落入预先声明的范围。GPT、Claude 和人工复现独立列示，缺失结果留空。
+
+## 使用
+
+从仓库根目录复制两个完整技能目录到同一个技能根目录。下例是 Codex 的首次安装；Claude Code 改用 `$HOME/.claude/skills`。已有同名安装时先比较并保留本地修改，也可直接让编码 Agent 读取仓库里的 `skills/amp2agent/SKILL.md`。
+
+```bash
+dest="$HOME/.agents/skills"
+mkdir -p "$dest"
+for skill in paper2agent amp2agent; do
+  if [ ! -e "$dest/$skill" ]; then cp -R "skills/$skill" "$dest/"; fi
+done
+```
+
+重启宿主后可这样请求。把路径换成实际材料，没有的历史列可省略。
+
+```text
+使用 $amp2agent 审计 paper.pdf、supplement.pdf 和评估仓库 repo/。
+原文目标是表 2 指定模型行。已有对照在 gpt.csv、claude.csv 和 manual.csv。
+先冻结原文计划，按同一口径对照，记录每轮证据，输出到 study/。
+```
+
+- [五维知识入口](skills/amp2agent/SKILL.md)及[文献依据](skills/amp2agent/references/literature.md)。
+- [双分支纠错与数据格式](skills/amp2agent/references/audit.md)及 [PepNet 表 1 原值示例](skills/amp2agent/examples/pepnet-table1.json)。缺区间不会默认通过。原文未说明的改动保留探索性标记。
+- [五类外部报告与真实 stdio 调用示例](skills/amp2agent/references/external.md)。实际外部工具需对选定仓库逐一适配；内置回放不会被认作独立运行。
+- [论文 Agent 交付结构](skills/amp2agent/references/delivery.md)。完整转换需支持子代理的宿主、Git、uv 与相应仓库运行环境。
+
+## 真实论文读表示例
+
+[反馈 GAN 论文表 4 的核验 Agent](skills/amp2agent/examples/fbgan-table4/SKILL.md) 读取原表三个百分数，经原生函数和 stdio MCP 分别复算均值。两者都得到原文的 32.6%。括号内 0.8 是分类器间的标准差，不能直接当作重复实验容差，因此结论保留为 pending。这个示例不涉及重跑 CAMPR4 或作者的生成模型。
+
+```bash
+uv run skills/amp2agent/examples/fbgan-table4/demo.py --output "$(mktemp -d)/table4"
+```
+
+## 本地验证
+
+```bash
+A=skills/amp2agent
+python3 "$A/scripts/amp_audit.py" "$A/examples/demo/plan.json" "$A/examples/demo/history.json" --markdown
+python3 -m unittest discover -s tests -p 'test_amp_audit.py' -v
+uv run tests/test_amp_mcp.py
+```
+
+审计脚本仅需 Python 3.11+。退出码 0 表示初始化成功或本计划通过，1 表示报告已生成但未通过，2 表示输入错误。MCP 测试用 uv 安装脚本内指定的 SDK。下面保留通用 Paper2Agent 的说明、示例和原始论文引用。
+
+---
+
 <p align="center">
   <img src="./logo/paper2agent_logo.png" alt="Paper2Agent Logo" width="600px" />
 </p>

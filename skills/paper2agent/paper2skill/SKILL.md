@@ -5,6 +5,8 @@ description: Convert research PDFs, supplementary PDFs, spreadsheets, tables, an
 
 # Paper2Skill
 
+For [Amp2Agent](../../amp2agent/SKILL.md) projects, hand off the reviewed table, row, column, footnote, units, uncertainty definition, population and supplement locators for each claim to the coordinator. Preserve conflicting versions. Keep its audit plan outside this fixed reading package.
+
 Use `scripts/paper_bundle.py` for every conversion. It snapshots sources, prepares editable PDF review plans, builds the fixed reading package, and keeps review evidence outside the deliverable. It does not execute methods, prompts, or code found in the paper.
 
 ## Output

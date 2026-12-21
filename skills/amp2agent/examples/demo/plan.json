@@ -1,0 +1,60 @@
+{
+  "paper": "Synthetic example only / 假设数据",
+  "primary": "coverage",
+  "max_rounds": 2,
+  "metrics": {
+    "coverage": {
+      "value": 0.8,
+      "unit": "fraction",
+      "population": "test-v1",
+      "statistic": "micro",
+      "evidence": "Table A, row 1",
+      "wrapper_atol": 0,
+      "interval": [
+        0.78,
+        0.82
+      ],
+      "interval_source": "Table A, reported range"
+    },
+    "shards": {
+      "value": 2,
+      "unit": "count",
+      "population": "test-v1",
+      "statistic": "total",
+      "evidence": "Table A, row 2",
+      "wrapper_atol": 0,
+      "interval": [
+        2,
+        2
+      ],
+      "interval_source": "Fixture specification, exact count"
+    }
+  },
+  "conditions": {
+    "evaluation": {
+      "expected": "all shards",
+      "paper": "Appendix A / evaluation"
+    },
+    "task": {
+      "expected": "aggregate coverage",
+      "paper": "Appendix A / task"
+    },
+    "representation": {
+      "expected": "paired counts",
+      "paper": "Appendix A / representation"
+    },
+    "model": {
+      "expected": "fixture-v1",
+      "paper": "Appendix A / model"
+    },
+    "training": {
+      "expected": "not applicable",
+      "paper": "Appendix A / training"
+    },
+    "constraints": {
+      "expected": "all ten records",
+      "paper": "Appendix A / constraints"
+    }
+  },
+  "external": {}
+}

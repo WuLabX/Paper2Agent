@@ -1,0 +1,4 @@
+interface:
+  display_name: "Amp2Agent"
+  short_description: "审计抗菌肽论文原值、评估代码、MCP 与历史复现实验"
+  default_prompt: "请用 $amp2agent 将抗菌肽论文和已有评估结果整理成论文 Agent，分别核验论文原值与封装一致性。"

@@ -1,0 +1,20 @@
+{
+  "run_id": "round-0",
+  "tool": {
+    "category": "sequence",
+    "name": "fixture-coverage",
+    "version": "1.0",
+    "weights": "not applicable",
+    "parameters": {
+      "aggregation": "micro"
+    },
+    "input_sha256": "e8241b201ee5ef8ac009866b58da76b4c30134d3b100454c0ef6a9d85bbcf99e"
+  },
+  "metric": "coverage",
+  "result": {
+    "value": 0.8,
+    "unit": "fraction",
+    "population": "test-v1",
+    "statistic": "micro"
+  }
+}

@@ -1,0 +1,6 @@
+--- a/summary.py
++++ b/summary.py
+@@ -1,2 +1,2 @@
+ def coverage(eligible, totals):
+-    return sum(eligible[:-1]) / sum(totals)
++    return sum(eligible) / sum(totals)

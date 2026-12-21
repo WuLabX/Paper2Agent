@@ -1,0 +1,178 @@
+{
+  "plan_sha256": "66ca9fedbe6b67f361f7e02611a5c0fdde1367f275aff016225f5423452e6a56",
+  "comparators": {
+    "gpt": {
+      "coverage": {
+        "value": 0.7,
+        "unit": "fraction",
+        "population": "test-v1",
+        "statistic": "micro",
+        "evidence": "gpt / synthetic log"
+      }
+    },
+    "claude": {
+      "coverage": {
+        "value": 0.69,
+        "unit": "fraction",
+        "population": "test-v1",
+        "statistic": "micro",
+        "evidence": "claude / synthetic log"
+      }
+    },
+    "manual": {
+      "coverage": {
+        "value": 0.71,
+        "unit": "fraction",
+        "population": "test-v1",
+        "statistic": "micro",
+        "evidence": "manual / synthetic log"
+      }
+    }
+  },
+  "rounds": [
+    {
+      "run_id": "round-0",
+      "conditions": {
+        "evaluation": {
+          "actual": "last shard omitted from numerator",
+          "code": "fixture / evaluation",
+          "execution": "log-0 / evaluation"
+        },
+        "task": {
+          "actual": "aggregate coverage",
+          "code": "fixture / task",
+          "execution": "log-0 / task"
+        },
+        "representation": {
+          "actual": "paired counts",
+          "code": "fixture / representation",
+          "execution": "log-0 / representation"
+        },
+        "model": {
+          "actual": "fixture-v1",
+          "code": "fixture / model",
+          "execution": "log-0 / model"
+        },
+        "training": {
+          "actual": "not applicable",
+          "code": "fixture / training",
+          "execution": "log-0 / training"
+        },
+        "constraints": {
+          "actual": "all ten records",
+          "code": "fixture / constraints",
+          "execution": "log-0 / constraints"
+        }
+      },
+      "native": {
+        "coverage": {
+          "value": 0.7,
+          "unit": "fraction",
+          "population": "test-v1",
+          "statistic": "micro",
+          "evidence": "native-0 / coverage"
+        },
+        "shards": {
+          "value": 2,
+          "unit": "count",
+          "population": "test-v1",
+          "statistic": "total",
+          "evidence": "native-0 / shards"
+        }
+      },
+      "mcp": {
+        "coverage": {
+          "value": 0.7,
+          "unit": "fraction",
+          "population": "test-v1",
+          "statistic": "micro",
+          "evidence": "mcp-0 / coverage"
+        },
+        "shards": {
+          "value": 2,
+          "unit": "count",
+          "population": "test-v1",
+          "statistic": "total",
+          "evidence": "mcp-0 / shards"
+        }
+      },
+      "external": {}
+    },
+    {
+      "run_id": "round-1",
+      "conditions": {
+        "evaluation": {
+          "actual": "all shards",
+          "code": "fixture / evaluation",
+          "execution": "log-1 / evaluation"
+        },
+        "task": {
+          "actual": "aggregate coverage",
+          "code": "fixture / task",
+          "execution": "log-1 / task"
+        },
+        "representation": {
+          "actual": "paired counts",
+          "code": "fixture / representation",
+          "execution": "log-1 / representation"
+        },
+        "model": {
+          "actual": "fixture-v1",
+          "code": "fixture / model",
+          "execution": "log-1 / model"
+        },
+        "training": {
+          "actual": "not applicable",
+          "code": "fixture / training",
+          "execution": "log-1 / training"
+        },
+        "constraints": {
+          "actual": "all ten records",
+          "code": "fixture / constraints",
+          "execution": "log-1 / constraints"
+        }
+      },
+      "native": {
+        "coverage": {
+          "value": 0.8,
+          "unit": "fraction",
+          "population": "test-v1",
+          "statistic": "micro",
+          "evidence": "native-1 / coverage"
+        },
+        "shards": {
+          "value": 2,
+          "unit": "count",
+          "population": "test-v1",
+          "statistic": "total",
+          "evidence": "native-1 / shards"
+        }
+      },
+      "mcp": {
+        "coverage": {
+          "value": 0.8,
+          "unit": "fraction",
+          "population": "test-v1",
+          "statistic": "micro",
+          "evidence": "mcp-1 / coverage"
+        },
+        "shards": {
+          "value": 2,
+          "unit": "count",
+          "population": "test-v1",
+          "statistic": "total",
+          "evidence": "mcp-1 / shards"
+        }
+      },
+      "external": {},
+      "change": {
+        "dimension": "evaluation",
+        "basis": "paper",
+        "reference": "Appendix A, all shards",
+        "reason": "Include the last shard in the numerator",
+        "patch": "aggregation.patch",
+        "sha256": "6c352aa16132a56f6d5252d89ec9ba65d7b37580ff6e8d7515aac091c5bc023d"
+      }
+    }
+  ]
+}

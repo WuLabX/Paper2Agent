@@ -5,6 +5,8 @@ description: Convert Python, R, or command-line research repositories into teste
 
 # Paper2MCP
 
+When invoked by [Amp2Agent](../../amp2agent/SKILL.md), carry its scope and frozen plan through all routes. Bind only existing aggregate evaluation and report interfaces. Keep main and third-party projects independent. Record direct results at stage 2 and actual MCP results at stages 3–5 against the same input identity. A packaged server can pass transport and wrapper checks while the publication comparison remains unresolved. Run source corrections as separately identified evaluation revisions, never as benchmark adjustments inside a wrapper.
+
 Build a tested MCP server from a research repository. Select useful operations, bind each to an existing implementation, and expose it through a minimal wrapper. Scientific computation stays in the repository's code; the skill coordinates selection, execution, implementation, and verification.
 
 ## Start here

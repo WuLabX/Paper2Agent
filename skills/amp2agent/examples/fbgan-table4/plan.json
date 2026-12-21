@@ -1,0 +1,61 @@
+{
+  "paper": "Zervou et al. (2024), DOI 10.3390/ijms25105506, Table 4, FBGAN",
+  "primary": "reported_mean",
+  "max_rounds": 0,
+  "metrics": {
+    "reported_mean": {
+      "value": 32.6,
+      "unit": "percent",
+      "population": "Table 4 / FBGAN",
+      "statistic": "unweighted mean of three published classifier percentages",
+      "evidence": "Table 4, FBGAN, Average among Classifiers",
+      "wrapper_atol": 0
+    }
+  },
+  "conditions": {
+    "evaluation": {
+      "expected": "unweighted mean of three published classifier percentages",
+      "paper": "Zervou et al. (2024), DOI 10.3390/ijms25105506, Table 4, FBGAN / Average among Classifiers column, arithmetic interpretation"
+    },
+    "task": {
+      "expected": "published aggregate arithmetic",
+      "paper": "Zervou et al. (2024), DOI 10.3390/ijms25105506, Table 4, FBGAN / aggregation check only"
+    },
+    "representation": {
+      "expected": "three percentages",
+      "paper": "Zervou et al. (2024), DOI 10.3390/ijms25105506, Table 4, FBGAN / caption and column labels"
+    },
+    "model": {
+      "expected": "FBGAN row",
+      "paper": "Zervou et al. (2024), DOI 10.3390/ijms25105506, Table 4, FBGAN / row label"
+    },
+    "training": {
+      "expected": "not applicable to arithmetic",
+      "paper": "Zervou et al. (2024), DOI 10.3390/ijms25105506, Table 4, FBGAN / scope limited to published table"
+    },
+    "constraints": {
+      "expected": "RF, SVM, ANN only",
+      "paper": "Zervou et al. (2024), DOI 10.3390/ijms25105506, Table 4, FBGAN / header"
+    }
+  },
+  "external": {
+    "reported_mean": {
+      "paper": "Table 4, RF/SVM/ANN columns. Local summary adapter only, not CAMPR4.",
+      "mode": "external",
+      "tool": {
+        "name": "published-column-mean",
+        "version": "1",
+        "weights": "not applicable",
+        "parameters": {
+          "columns": [
+            "RF",
+            "SVM",
+            "ANN"
+          ]
+        },
+        "category": "activity",
+        "input_sha256": "26d90c758d30bb86012a7846736f65102544c9278d7d3d410c7fab68a9fd72ec"
+      }
+    }
+  }
+}

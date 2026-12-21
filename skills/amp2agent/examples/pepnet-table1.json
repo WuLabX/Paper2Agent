@@ -1,0 +1,74 @@
+{
+  "paper": "Han et al. (2024), PepNet, DOI 10.1038/s42003-024-06911-1, Table 1, PepNet (Standard)",
+  "primary": "f1",
+  "max_rounds": 3,
+  "metrics": {
+    "acc": {
+      "value": 0.95,
+      "unit": "fraction",
+      "population": "AMP test / 1670",
+      "statistic": "Table 1 / acc",
+      "evidence": "Table 1 / Standard / acc",
+      "wrapper_atol": 0
+    },
+    "recall": {
+      "value": 0.954,
+      "unit": "fraction",
+      "population": "AMP test / 1670",
+      "statistic": "Table 1 / recall",
+      "evidence": "Table 1 / Standard / recall",
+      "wrapper_atol": 0
+    },
+    "precision": {
+      "value": 0.947,
+      "unit": "fraction",
+      "population": "AMP test / 1670",
+      "statistic": "Table 1 / precision",
+      "evidence": "Table 1 / Standard / precision",
+      "wrapper_atol": 0
+    },
+    "f1": {
+      "value": 0.951,
+      "unit": "fraction",
+      "population": "AMP test / 1670",
+      "statistic": "Table 1 / f1",
+      "evidence": "Table 1 / Standard / f1",
+      "wrapper_atol": 0
+    },
+    "mcc": {
+      "value": 0.901,
+      "unit": "coefficient",
+      "population": "AMP test / 1670",
+      "statistic": "Table 1 / mcc",
+      "evidence": "Table 1 / Standard / mcc",
+      "wrapper_atol": 0
+    }
+  },
+  "conditions": {
+    "evaluation": {
+      "expected": "AMP test / 1670",
+      "paper": "Data preparation, Table 1"
+    },
+    "task": {
+      "expected": "AMP binary classification",
+      "paper": "Performance comparison on AMP prediction"
+    },
+    "representation": {
+      "expected": "residue features to sequence pooling",
+      "paper": "Overview of the PepNet framework, Generation of peptide-wise binary prediction"
+    },
+    "model": {
+      "expected": "PepNet (Standard)",
+      "paper": "Table 1"
+    },
+    "training": {
+      "expected": "AMP train / validation / test = 5340 / 1336 / 1670",
+      "paper": "Data preparation"
+    },
+    "constraints": {
+      "expected": "AMP cohort only, exclude AIP task",
+      "paper": "Tables 1 and 2"
+    }
+  },
+  "external": {}
+}
